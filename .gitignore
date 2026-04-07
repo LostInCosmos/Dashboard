@@ -8,12 +8,13 @@ __pycache__/
 .venv/
 venv/
 env/
+__init__.py
 
 # Environment variables
 .env
 
 # Alembic
-migrations/versions/*.pyc
+migrations/
 
 # Editor
 .vscode/

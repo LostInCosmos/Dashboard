@@ -9,7 +9,8 @@ import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(__file__)))
 
 from app.db.database import Base
-import app.models.user  # noqa: F401
+import app.models.user       # noqa: F401
+import app.models.medecines  # noqa: F401
 
 config = context.config
 

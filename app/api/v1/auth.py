@@ -53,4 +53,4 @@ def authenticate(payload: AuthenticateRequest, db: Session = Depends(get_db)):
             detail="Invalid email or password.",
         )
 
-    return AuthResponse(message="Authenticated successfully.", email=payload.email)
+    return AuthResponse(message="Authenticated successfully.", email=payload.email, key=user.key)
